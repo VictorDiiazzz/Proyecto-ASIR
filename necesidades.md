@@ -1,5 +1,5 @@
 # Necesidades de la empresa
-Análisis de necesidades · Tienda [nombre de tu tienda]
+Análisis de necesidades · Tienda de informática
 
 | Problema | Necesidad | Posible solución |
 |---|---|---|
