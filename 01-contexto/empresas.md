@@ -2,7 +2,7 @@
 
 PIMA · 1.º ASIR · UD02 · Sesión 6 · 17/11/2026
 
-**Alias o iniciales:** Víctor
+**Alias o iniciales:** VMDC
 
 > Este archivo se publica en tu repositorio. Escribe solo tu alias o tus iniciales: ni nombre completo, ni correo, ni teléfono.
 
@@ -49,9 +49,9 @@ Tipos de empresa que puedes usar: venta y distribución · soporte y mantenimien
 
 | Empresa | Actividad principal | Producto o servicio que ofrece | Tipo de empresa | Característica organizativa (con un dato del caso) |
 |---|---|---|---|---|
-| A · TecnoTienda | Venta de equipos y material informático a particulares, con taller de reparación | Ordenadores, portátiles, impresoras, componentes, periféricos, routers y cables; reparación y mantenimiento básico | Venta y distribución | Microempresa con estructura sencilla: tiene 5 personas y una propietaria que dirige, fija precios y elige proveedores |
-| B · RedesMancha | Instalación y administración de redes y servidores para empresas, colegios y ayuntamientos | Redes cableadas y wifi, configuración de servidores, administración de sistemas y contratos mensuales de mantenimiento con soporte remoto o presencial | Redes y sistemas | Pequeña empresa con áreas diferenciadas: tiene 12 personas, con 7 técnicos de instalación y 2 de soporte, y dos socios que dirigen |
-| C · Aplicaciones Centro | Desarrollo de aplicaciones de gestión a medida | Aplicaciones personalizadas para cada cliente, más mantenimiento, corrección de errores y soporte a usuarios por una cuota | Desarrollo de software | Pequeña empresa organizada por proyectos: tiene 20 personas, con 3 jefes de proyecto que coordinan a 12 programadores |
+| A · TecnoTienda | Venta de equipos y material informático a particulares, con taller de reparación | Sobre todo productos: ordenadores, portátiles, impresoras, componentes, periféricos, routers y cables. Como servicio: reparación y mantenimiento básico | Venta y distribución | Microempresa con estructura sencilla: tiene 5 personas y una propietaria que dirige, fija precios y elige proveedores |
+| B · RedesMancha | Instalación y administración de redes y servidores para empresas, colegios y ayuntamientos | Servicios: redes cableadas y wifi, configuración de servidores, administración de sistemas y contratos mensuales de mantenimiento con soporte remoto o presencial | Redes y sistemas | Pequeña empresa con áreas diferenciadas: tiene 12 personas, con 7 técnicos de instalación y 2 de soporte, y dos socios que dirigen |
+| C · Aplicaciones Centro | Desarrollo de aplicaciones de gestión a medida | Servicios: aplicaciones a medida para cada cliente, más mantenimiento, corrección de errores y soporte a usuarios por una cuota | Desarrollo de software | Pequeña empresa organizada por proyectos: tiene 20 personas, con 3 jefes de proyecto que coordinan a 12 programadores |
 
 ## Parte B · Organización y funciones
 
@@ -87,10 +87,67 @@ Respuesta: A Aplicaciones Centro (C), porque desarrolla aplicaciones de gestión
 **Empresa elegida:** B · RedesMancha
 
 ```text
-Socios (2): dirigen la empresa
-  - Socio comercial (1): visita a los clientes y prepara los presupuestos
-  - Jefe técnico (1): planifica los trabajos
+Socios (2): dirigen la empresa. Uno visita a los clientes y prepara los presupuestos; el otro es el jefe técnico y planifica los trabajos
   - Técnicos de instalación (7): instalan redes y servidores y se desplazan a los clientes
-  - Soporte técnico (2): atienden incidencias por teléfono y en remoto
+  - Técnicos de soporte (2): atienden las incidencias por teléfono y en remoto
   - Administración (1): facturas, contratos y pagos
 ```
+
+---
+
+# Primera evaluación · Partes D y E
+
+> Pega este bloque **al final** de tu `empresas.md`. Sustituye cada `…` por tu respuesta.
+
+## Parte D · Organización de una empresa
+
+Elige una empresa: TecnoTienda, RedesMancha o Aplicaciones Centro. Usa solo la descripción de «Los casos», al principio de este archivo.
+
+**Empresa elegida:** RedesMancha
+
+Escribe todas sus áreas. Añade las filas que necesites y no inventes departamentos que no aparecen en el caso. Si hiciste el organigrama opcional, puedes aprovecharlo.
+
+| Área o departamento | Personal responsable (quién y cuántas personas) | Funciones principales |
+|---|---|---|
+| Dirección y comercial | Dos socios (2 personas): uno visita a los clientes y prepara los presupuestos; el otro es el jefe técnico | Dirigir la empresa, preparar presupuestos y planificar los trabajos |
+| Departamento técnico | Siete técnicos (7 personas) | Instalar redes cableadas y wifi, configurar servidores, administrar los sistemas de los clientes y desplazarse a las instalaciones |
+| Soporte | Dos técnicos de soporte (2 personas) | Atender las incidencias por teléfono y en remoto |
+| Administración | Una administrativa (1 persona) | Llevar facturas, contratos y pagos |
+
+**D1. ¿Quién dirige o coordina el trabajo de la empresa?**
+
+Respuesta: Dirigen los dos socios. Uno de ellos es el jefe técnico y planifica los trabajos. El otro visita a los clientes y prepara los presupuestos. Son 2 de las 12 personas de la empresa.
+
+**D2. Pon un ejemplo de cómo colaboran dos áreas para atender a un cliente. Di qué hace cada una.**
+
+Respuesta: Un colegio quiere wifi en las aulas. La dirección (el socio que visita a los clientes) va al colegio y prepara el presupuesto. Después, el jefe técnico planifica el trabajo y el departamento técnico (los siete técnicos) se desplaza al colegio e instala la red. Al terminar, administración (la administrativa) hace la factura.
+
+## Parte E · Necesidades más demandadas
+
+Cinco empresas de la zona dicen qué necesitan. Los datos son ficticios.
+
+| Empresa | Necesidades informáticas |
+|---|---|
+| Comercio | Red wifi y copias de seguridad |
+| Clínica | Seguridad informática y copias de seguridad |
+| Academia | Red wifi y mantenimiento |
+| Asesoría | Acceso remoto y copias de seguridad |
+| Taller | Red wifi y mantenimiento |
+
+**E1. ¿En cuántas empresas aparece cada necesidad?**
+
+| Necesidad informática | Número de empresas |
+|---|---|
+| Red wifi | 3 |
+| Copias de seguridad | 3 |
+| Seguridad informática | 1 |
+| Mantenimiento | 2 |
+| Acceso remoto | 1 |
+
+**E2. ¿Cuáles son las dos necesidades más demandadas en este grupo de empresas?**
+
+Respuesta: Red wifi y copias de seguridad.
+
+**E3. Justifica tu respuesta con los números de E1.**
+
+Respuesta: La red wifi aparece en 3 de las 5 empresas (comercio, academia y taller). Las copias de seguridad también aparecen en 3 de las 5 (comercio, clínica y asesoría). El mantenimiento aparece en 2 empresas, y la seguridad informática y el acceso remoto en 1 cada una. Estos datos son ficticios y solo valen para este grupo de cinco empresas, no para todo el sector.
